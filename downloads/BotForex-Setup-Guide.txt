@@ -1,0 +1,13 @@
+BOT FOREX - BỘ CÀI MẪU (MVP)
+
+Version: v1.0.0-mvp
+Updated: 28/02/2026
+
+1) Tải file bot chính thức từ GitHub Releases của dự án.
+2) Giải nén và copy file vào thư mục Experts (MT4/MT5).
+3) Bật AutoTrading và gắn bot vào chart theo khuyến nghị.
+
+Lưu ý:
+- Đây là file hướng dẫn mẫu để landing page có nút tải hoạt động ngay.
+- Khi có bản bot thật, thay link tải trong index.html bằng file .zip/.ex4/.ex5 chính thức.
+- Giao dịch tài chính có rủi ro, không cam kết lợi nhuận.
